@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="ECG heartbeat line">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D3B66"/>
+      <stop offset="0.5" stop-color="#1E88E5"/>
+      <stop offset="1" stop-color="#90CAF9"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#90CAF9" stroke-opacity="0.25" stroke-width="1"/>
+    </pattern>
+    <style>
+      .line { stroke-dasharray: 2000; stroke-dashoffset: 2000; animation: draw 4.5s linear infinite; }
+      @keyframes draw {
+        0%   { stroke-dashoffset: 2000; opacity: 1; }
+        70%  { stroke-dashoffset: 0;    opacity: 1; }
+        90%  { stroke-dashoffset: 0;    opacity: 1; }
+        100% { stroke-dashoffset: 0;    opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect width="900" height="100" fill="url(#grid)"/>
+  <path d="M0,50 H60 Q80,30 100,50 H130 L140,58 L158,6 L176,86 L188,50 H220 Q255,14 290,50 H450 H510 Q530,30 550,50 H580 L590,58 L608,6 L626,86 L638,50 H670 Q705,14 740,50 H900"
+        fill="none" stroke="#90CAF9" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="line" d="M0,50 H60 Q80,30 100,50 H130 L140,58 L158,6 L176,86 L188,50 H220 Q255,14 290,50 H450 H510 Q530,30 550,50 H580 L590,58 L608,6 L626,86 L638,50 H670 Q705,14 740,50 H900"
+        fill="none" stroke="url(#g)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
