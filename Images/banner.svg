@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Healthcare Data Patterns and Patient Demographic Analysis">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A2A4F"/>
+      <stop offset="0.5" stop-color="#1565C0"/>
+      <stop offset="1" stop-color="#29B6F6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#E3F2FD" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#E3F2FD" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="round"><rect width="1000" height="260" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+    <rect width="1000" height="260" fill="url(#glow)"/>
+    <path d="M0,205 C200,165 400,245 600,205 S900,175 1000,210 V260 H0 Z" fill="#ffffff" fill-opacity="0.08"/>
+    <path d="M0,228 C250,200 450,260 700,228 S920,210 1000,232 V260 H0 Z" fill="#ffffff" fill-opacity="0.12"/>
+
+    <circle cx="160" cy="130" r="92" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+    <circle cx="160" cy="130" r="78" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5"/>
+    <g fill="#ffffff" fill-opacity="0.24">
+      <rect x="110" y="114" width="100" height="32" rx="9"/>
+      <rect x="144" y="80" width="32" height="100" rx="9"/>
+    </g>
+    <rect x="157" y="62" width="6" height="140" rx="3" fill="#ffffff"/>
+    <circle cx="160" cy="60" r="7" fill="#ffffff"/>
+    <path d="M160,192 C124,182 124,160 160,152 C196,144 196,122 160,114 C132,108 132,92 160,86" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="170" cy="80" r="8" fill="#ffffff"/>
+    <circle cx="173" cy="78" r="2" fill="#1565C0"/>
+
+    <g fill="#ffffff">
+      <rect x="896" y="118" width="84" height="108" rx="5" fill-opacity="0.2"/>
+      <rect x="880" y="150" width="24" height="76" rx="4" fill-opacity="0.16"/>
+      <rect x="972" y="150" width="24" height="76" rx="4" fill-opacity="0.16"/>
+      <rect x="930" y="186" width="16" height="40" rx="3" fill-opacity="0.45"/>
+      <g fill-opacity="0.4">
+        <rect x="908" y="134" width="12" height="12" rx="2"/>
+        <rect x="946" y="134" width="12" height="12" rx="2"/>
+        <rect x="908" y="156" width="12" height="12" rx="2"/>
+        <rect x="946" y="156" width="12" height="12" rx="2"/>
+        <rect x="908" y="178" width="12" height="12" rx="2"/>
+        <rect x="946" y="178" width="12" height="12" rx="2"/>
+      </g>
+      <rect x="931" y="88" width="14" height="38" rx="3" fill-opacity="0.75"/>
+      <rect x="919" y="100" width="38" height="14" rx="3" fill-opacity="0.75"/>
+    </g>
+
+    <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#ffffff">
+      <text x="300" y="110">Healthcare Data Patterns</text>
+      <text x="300" y="154">and Patient Demographic Analysis</text>
+    </g>
+    <rect x="300" y="176" width="540" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.4"/>
+    <text x="300" y="210" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#BBDEFB" letter-spacing="1.5">Exploratory Data Analysis Using Python</text>
+  </g>
+</svg>
